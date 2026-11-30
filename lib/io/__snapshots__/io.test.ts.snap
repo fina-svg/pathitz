@@ -1,0 +1,36 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`exports > reference regression: demo project results are stable 1`] = `
+[
+  [
+    "S-01",
+    "gen-ld-200x60",
+    "to_verify",
+    19.5,
+  ],
+  [
+    "S-02",
+    "gen-pt-300x35",
+    "to_verify",
+    27,
+  ],
+  [
+    "S-03",
+    "gen-wt-200x30",
+    "to_verify",
+    15.2,
+  ],
+  [
+    "S-04",
+    "gen-pt-75x35",
+    "to_verify",
+    9.2,
+  ],
+  [
+    "S-05",
+    "gen-irl-25",
+    "to_verify",
+    33.6,
+  ],
+]
+`;
